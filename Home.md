@@ -67,7 +67,6 @@ Het doel is om de website zo visueel laagdrempelig te maken zodat het voor ieder
 
 
 **Oplevering **
-Beschrijf zo concreet mogelijk wat je oplevert.
 
 We leveren een overzichtspagina op met daarin:
 * Persoonlijke pagina: profiel instellingen, aanbevolen, favorieten.
