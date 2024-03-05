@@ -10,9 +10,7 @@ Teamleden: Akiko, Abeer, Alisa, Daan, Jesse en Tom
 
 **Voor welke organisatie ga je de opdracht uitvoeren?**
 We gaan deze opdracht voor de Oba bibliotheek uitvoeren.
-
-**Voor- en achternaam contactpersoon en contactgegevens**
-
+Voor- en achternaam contactpersoon en contactgegevens
 Ons contactpersoon is: Mark Vos, [m.vos@oba.nl](mailto:m.vos@oba.nl), 06 345 004 14 
 
 **Datum aanvraag**
