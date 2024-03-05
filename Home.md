@@ -7,7 +7,7 @@ OBA Debriefing
 Teamleden: Akiko, Abeer, Alisa, Daan, Jesse en Tom
 
 
-Contactgegevens:
+**Contactgegevens:**
 
 Voor welke organisatie ga je de opdracht uitvoeren?
 Bedrijfsnaam
@@ -20,7 +20,7 @@ Datum oplevering
  Datum van oplevering: 14/03/2024
 
 
-Achtergrondinformatie:
+**Achtergrondinformatie:**
 Wie is de opdrachtgever?
 Oba, afkorting voor een openbare Bibliotheek Amsterdam, is de openbare bibliotheek-organisatie van en voor de gemeenten Amsterdam, Diemen en Ouder-Amstel. De Centrale Bibliotheek is gevestigd op het Oosterdokseiland nabij het Centraal Station in Amsterdam-Centrum. Voorts zijn er 28 filialen verspreid door de hele gemeente en in Weesp, Diemen, Duivendrecht en Ouderkerk aan de Amstel. De OBA vervult samen met de Stadsbibliotheek Haarlem de wetenschappelijke steunfunctie voor de provincie Noord-Holland.
 Welke diensten biedt hij aan?
@@ -35,41 +35,40 @@ Culturele programmering
 Gemeenschapsdiensten
 
 
-Wat zijn de unique selling points van het bedrijf?
+**Wat zijn de unique selling points van het bedrijf?**
 Ze willen dat kennis, cultuur, en informatie voor iedereen toegankelijk is. Op deze manier stimuleren ze betrokkenheid en ontmoetingen in de stad en buurt. Diversiteit en inclusiviteit, Maatschappelijke betrokkenheid, Toegang tot kennis en informatie, Innovatie en technologie en Cultuur en creativiteit.
 
 
-Zijn er belangrijk mijlpalen of gebeurtenissen?
+**Zijn er belangrijk mijlpalen of gebeurtenissen?**
 Oba Next is een nieuwe mijlpaal voor bouw in Zuidoost. De gemeente Amsterdam maakt de  weg vrij voor de doorstart van de bouw van OBA Next, een prachtig nieuwe OBA-vestiging in Zuidoost, helemaal uitgerust als bibliotheek van de toekomst. Een bibliotheek voor deze, maar vooral voor volgende generaties Amsterdammers.
 
 
-Opdrachtomschrijving:
+**Opdrachtomschrijving:**
 OBA willen een overzichtelijke persoonlijke omgeving creëren voor de bibliotheeksleden. Dit moet een account (profiel) pagina zijn waar de gebruiker zijn profiel kan ziet, zijn preferenties en abbonnement kan beheren, favoriten opslaan, boeken kan zoeken en zoekopdrachten opslaan, de overzicht van de geleende broeken (met de teruggeving termijn erbij). Daarbij kan de gebruiker ook (als er sprake van is) zijn account linken aan de familiepagina, waarbij hij de account van alle gezinsleden (persoonlijke informatie, favoriten en geleende boeken) ook kan bekijken.
 
 
 te laat ingeleverde artikelen, inspiratie 
-als je bent ingelogd kan je lijsten bijhouden account beheren hoe we op logische manier de structuur kunnen geven. Wat voor reserveringen lijsten er zijn, 
-controle over eigen data, klantinzicht, nieuwe toepassingen. controle over eigen data, data aanpassen.
+als je bent ingelogd kan je lijsten bijhouden account beheren hoe we op logische manier de structuur kunnen geven. Wat voor reserveringen lijsten er zijn, controle over eigen data, klantinzicht, nieuwe toepassingen. controle over eigen data, data aanpassen.
 
 
 
-Aanleiding
+**Aanleiding**
 
-Wat is de reden dat de opdracht wordt ingediend en waarom op dit moment?
+_Wat is de reden dat de opdracht wordt ingediend en waarom op dit moment?_
 
-Waarom doen we dit? 
+_Waarom doen we dit? _
 
 De gebruikers hebben moeite met het overzicht wat er nu is. En ze weten niet precies waar ze naartoe moeten, er is geen visuele hiërarchie.
  
 De gebruikers hebben moeite met het inloggen, bankieren en het zoeken in de zoekmachine.
 
 
-Doelstelling
+**Doelstelling**
 
 Het doel is om de website zo visueel laagdrempelig te maken zodat het voor iedereen toegankelijk is om te kunnen gebruiken.
 
 
-Oplevering 
+**Oplevering **
 
 Beschrijf zo concreet mogelijk wat je oplevert.
 
@@ -82,22 +81,27 @@ We houden de huisstijl aan die wij hebben gekregen van OBA
 
 Alle details van de overzichtspagina zijn ook in de sitemap vermeld.
 
-Randvoorwaarden
-Wat hoort niet bij de oplevering?
+**Randvoorwaarden**
+**Wat hoort niet bij de oplevering?**
 We moeten op de huisstijl van de OBA ophouden, en als we wat veranderingen willen maken, dan moeten we hen overtuigen waarom we zo’n keuze maken.
-Wat is de planning van het project?
-Elke maandag om half 2 tot 2 uur hebben we een meeting in Teams. Donderdag om 14 maart hebben wij een afspraak om 09.00 tot 10.00 op locatie. 
-Wat is noodzakelijk om te kunnen starten met de opdracht?
+
+**Wat is de planning van het project?**
+Elke maandag om half 2 tot 2 uur hebben we een meeting in Teams. Donderdag om 14 maart hebben wij een afspraak om 09.00 tot 10.00 op locatie.
+ 
+**Wat is noodzakelijk om te kunnen starten met de opdracht?**
 Eerst een schets maken en daarna de code schrijven.
-Welke systemen, technieken of expertise zijn nodig?
+
+**Welke systemen, technieken of expertise zijn nodig?**
 Kennis van HTML, CSS, Node.js, Express, Ejs, formulieren en server side.
-Welke specificaties en eisen stelt het bedrijf aan de oplevering?
- Er zijn geen specifieke eisen.
-Zijn er obstakels denkbaar die extern liggen?
+
+**Welke specificaties en eisen stelt het bedrijf aan de oplevering?**
+Er zijn geen specifieke eisen.
+
+**Zijn er obstakels denkbaar die extern liggen?**
 Nee, er zijn geen externe obstakels.
 
 
-Gebruikers van het eindresultaat
+**Gebruikers van het eindresultaat**
 Voor wie is de website bedoeld?
 Wie is je doelgroep? 
 Alle leden (Alle leeftijden).
@@ -107,7 +111,7 @@ Waarop baseren zij hun keuzes?
 Hoe denken zij over het gebruik van het product of dienst?
 
 
-Relatie met andere projecten
+**Relatie met andere projecten**
 Is het onderdeel van een groter systeem of website?
 De OBA is geen onderdeel van een groter systeem.
 Is er een koppeling naar een ander systeem? Is het onderdeel van een grote campagne?
